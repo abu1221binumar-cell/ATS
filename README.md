@@ -93,8 +93,8 @@ create policy "public access candidates" on candidates for all using (true) with
 
 ### 3. Get your API credentials
 **Settings (⚙️) → API Keys** → copy:
-- **Project URL** (`https://xxxxx.supabase.co`)
-- **Publishable key** (starts with `sb_publishable_...` — do **not** use the Secret key)
+- **Project URL** mnstpppkwmxdyjrrwezn
+- **Publishable key** sb_publishable_oiHWqiZenPMw_1MtW5AlRg_K0oZWDs6
 
 ### 4. Configure both HTML files
 In **both** `hr.html` and `candidate.html`, find this block near the top of the `<script>` section and fill in your values:
